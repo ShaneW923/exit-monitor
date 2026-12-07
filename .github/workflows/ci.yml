@@ -1,0 +1,21 @@
+name: Build and test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Core regressions
+        run: scripts/test.sh
+      - name: Offline route integration
+        run: python3 scripts/test-local-routes.py
+      - name: Swift package tests
+        run: swift test
+      - name: Native app build
+        run: scripts/build.sh

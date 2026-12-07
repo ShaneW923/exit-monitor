@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "name": "当前网络",
+  "route": "systemRoute",
+  "proxyAddress": "",
+  "expectedIP": "203.0.113.10",
+  "clientIntegration": "none"
+}

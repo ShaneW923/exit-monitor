@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "name": "工作代理",
+  "route": "httpProxy",
+  "proxyAddress": "http://127.0.0.1:7890",
+  "expectedIP": "203.0.113.10",
+  "clientIntegration": "none"
+}

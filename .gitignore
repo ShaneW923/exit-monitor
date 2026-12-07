@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+dist/
+*.app/
+*.zip
+*.dmg
+*.local.json
+/configuration.json
+/日本出口监控使用说明.txt
+.env
+.env.*
+.codex/
+.agents/
+.aws/
