@@ -2,7 +2,7 @@
 
 一个 macOS 菜单栏工具，持续检查指定连接的公网 IPv4 是否符合预期，在出口偏离或持续检测失败时提醒，并展示最近 30 分钟的稳定性。
 
-[English](README.en.md) · [配置示例](Examples/configuration.json) · [贡献指南](CONTRIBUTING.md)
+[English](README.en.md) · [手动验收](docs/ACCEPTANCE.md) · [配置示例](Examples/configuration.json) · [贡献指南](CONTRIBUTING.md)
 
 ![仪表盘示例数据](docs/images/dashboard-dark.png)
 

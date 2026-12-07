@@ -21,10 +21,10 @@ python3 scripts/package-release.py
 
 ## GitHub
 
-准备仓库名 `exit-monitor`，上传已检查的源码包内容，再配置远端。
+源码仓库：[ShaneW923/exit-monitor](https://github.com/ShaneW923/exit-monitor)。日常开发可以直接 clone 此仓库；源码压缩包是独立分发的副本。
 
 仓库根目录应包含 Sources、Tests、Examples、scripts、docs、Package.swift、README、LICENSE、CONTRIBUTING 和 .github。不要把整个旧工作目录直接拖到 GitHub。
 
-CI 只做纯逻辑回归与编译，不自动发布 Release，也不运行需要登录桌面的 UI 测试。工作流已经编写，首次远端运行仍需在仓库建立后检查结果。
+CI 只做纯逻辑回归与编译，不自动发布 Release，也不运行需要登录桌面的 UI 测试。每次推送后应核对对应提交的工作流结果，当前状态见仓库 Actions 页面。
 
 确认许可、版本和签名策略后，再创建公开 Release 并附上相应构建。

@@ -20,5 +20,6 @@
 - Intel 版本已交叉编译，尚未进行 Intel Mac 实机运行验收。
 - UI 集成使用注入坐标，不能代替每台设备上的真实鼠标与通知授权操作验收。
 - 开发构建只有 ad-hoc 签名，尚未 Developer ID 签名或 Apple 公证。
-- GitHub 源码仓库发布及首次 CI 验证进行中；未公开发布二进制 Release。
+- 源码已公开至 [ShaneW923/exit-monitor](https://github.com/ShaneW923/exit-monitor)；未公开发布二进制 Release。
+- 远端自动检查的当前结果见 [GitHub Actions](https://github.com/ShaneW923/exit-monitor/actions/workflows/ci.yml)。
 - 用户实际桌面验收仍需按 [手动验收清单](ACCEPTANCE.md) 执行。
