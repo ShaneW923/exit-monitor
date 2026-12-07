@@ -9,6 +9,7 @@
 - 原生窗口集成：空配置不能开始监控，无效保存不会覆盖活动配置，有效保存后能重载；仪表盘各状态、长事件列表、较矮面板、卡片顺序、固定操作栏与悬停控制逻辑。
 - 深浅色仪表盘和首次设置页面已渲染检查；公开图片使用文档示例 IP。
 - Swift Package Manager 的 `swift build`。
+- [GitHub Actions 首次完整验收](https://github.com/ShaneW923/exit-monitor/actions/runs/47835995218)：核心回归、回环 HTTP/SOCKS5 集成、完整 Xcode 的 `swift test` 和 macOS 应用构建均通过；受测提交 `e0df5d6`。
 - 原生 `.app` 的 arm64 / x86_64 Universal 编译及 ad-hoc 签名验证。
 - 从源码压缩包解压到独立目录，再运行回归脚本和原生应用构建。
 - 两个发布压缩包的完整性、源码包的文件清单和脚本可执行权限、公开文档本地链接。
@@ -16,7 +17,7 @@
 
 ## 尚未完成或有限制
 
-- 此机器未安装完整 Xcode，`swift test` 因缺少 XCTest 未通过。同一组回归已通过独立 `scripts/test.sh` 运行；含 XCTest 的完整工具链及远端 GitHub CI 仍待验收。
+- 本机未安装完整 Xcode，`swift test` 因缺少 XCTest 无法运行；同一组测试已分别通过本机独立脚本和远端完整 Xcode 环境运行。
 - Intel 版本已交叉编译，尚未进行 Intel Mac 实机运行验收。
 - UI 集成使用注入坐标，不能代替每台设备上的真实鼠标与通知授权操作验收。
 - 开发构建只有 ad-hoc 签名，尚未 Developer ID 签名或 Apple 公证。
